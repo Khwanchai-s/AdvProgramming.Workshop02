@@ -1,0 +1,16 @@
+M:\2569-02_Csharp\AdvProgramming.Workshop02\bin\Debug\net11.0\AdvProgramming.Workshop02.exe
+M:\2569-02_Csharp\AdvProgramming.Workshop02\bin\Debug\net11.0\AdvProgramming.Workshop02.deps.json
+M:\2569-02_Csharp\AdvProgramming.Workshop02\bin\Debug\net11.0\AdvProgramming.Workshop02.runtimeconfig.json
+M:\2569-02_Csharp\AdvProgramming.Workshop02\bin\Debug\net11.0\AdvProgramming.Workshop02.runtimeconfig.dev.json
+M:\2569-02_Csharp\AdvProgramming.Workshop02\bin\Debug\net11.0\AdvProgramming.Workshop02.dll
+M:\2569-02_Csharp\AdvProgramming.Workshop02\bin\Debug\net11.0\AdvProgramming.Workshop02.pdb
+M:\2569-02_Csharp\AdvProgramming.Workshop02\obj\Debug\net11.0\AdvProgramming.Workshop02.GeneratedMSBuildEditorConfig.editorconfig
+M:\2569-02_Csharp\AdvProgramming.Workshop02\obj\Debug\net11.0\AdvProgramming.Workshop02.AssemblyInfoInputs.cache
+M:\2569-02_Csharp\AdvProgramming.Workshop02\obj\Debug\net11.0\AdvProgramming.Workshop02.AssemblyInfo.cs
+M:\2569-02_Csharp\AdvProgramming.Workshop02\obj\Debug\net11.0\AdvProgramming.Workshop02.csproj.CoreCompileInputs.cache
+M:\2569-02_Csharp\AdvProgramming.Workshop02\obj\Debug\net11.0\AdvProgramming.Workshop02.dll
+M:\2569-02_Csharp\AdvProgramming.Workshop02\obj\Debug\net11.0\refint\AdvProgramming.Workshop02.dll
+M:\2569-02_Csharp\AdvProgramming.Workshop02\obj\Debug\net11.0\AdvProgramming.Workshop02.pdb
+M:\2569-02_Csharp\AdvProgramming.Workshop02\obj\Debug\net11.0\AdvProgramming.Workshop02.genruntimeconfig.cache
+M:\2569-02_Csharp\AdvProgramming.Workshop02\obj\Debug\net11.0\ref\AdvProgramming.Workshop02.dll
+M:\2569-02_Csharp\AdvProgramming.Workshop02\obj\Debug\net11.0\AdvProgr.4AAE8ED7.Up2Date
