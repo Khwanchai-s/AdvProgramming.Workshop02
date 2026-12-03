@@ -12,7 +12,7 @@ class Program
             const decimal VatRate = 0.07m;
             const decimal DiscountRate = 0.10m;
             const decimal MinimumDiscount = 1000m;
-            
+            Console.WriteLine("Welcome to the Workshop 02 - Invoice Calculator");
             // TODO 1-3: Input
             // TODO 4: Validation
             // TODO 5a: Total and discount
